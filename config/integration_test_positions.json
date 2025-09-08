@@ -1,0 +1,99 @@
+{
+  "stamps": [
+    {
+      "name": "曾艺骁",
+      "department": "数智化部 大数据技术室",
+      "x": 80,
+      "y": 623,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "张新磊",
+      "department": "全业务支撑中心",
+      "x": 240,
+      "y": 623,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "刘波",
+      "department": "集成分公司",
+      "x": 400,
+      "y": 623,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "唐振华",
+      "department": "大数据智算中心",
+      "x": 80,
+      "y": 723,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "苏凯",
+      "department": "智慧家庭中心",
+      "x": 240,
+      "y": 723,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "李觅",
+      "department": "信息安全部",
+      "x": 400,
+      "y": 723,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "陈涛",
+      "department": "信息安全部",
+      "x": 80,
+      "y": 823,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "刘鹏",
+      "department": "信息安全部",
+      "x": 240,
+      "y": 823,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "代剑兵",
+      "department": "网络管理中心",
+      "x": 400,
+      "y": 823,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "张良斌",
+      "department": "网络管理中心",
+      "x": 80,
+      "y": 923,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2025-09-04T05:23:51.050Z",
+    "source": "integration_test",
+    "attendeesCount": 10
+  }
+}

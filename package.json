@@ -1,0 +1,36 @@
+{
+  "name": "electronic-signature-automation",
+  "version": "1.0.0",
+  "description": "电子签章自动化测试工具",
+  "main": "scripts/electronic_signature_mcp.js",
+  "bin": {
+    "electronic-signature": "./scripts/cli.js"
+  },
+  "scripts": {
+    "start": "node scripts/electronic_signature_mcp.js",
+    "test": "node scripts/test_runner.js",
+    "env-check": "node scripts/env_check.js",
+    "debug": "node scripts/start_chrome_with_debug.js",
+    "cli": "node scripts/cli.js",
+    "sign": "node scripts/cli.js run"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "chalk": "^4.1.2",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.10"
+  },
+  "keywords": [
+    "electronic-signature",
+    "automation",
+    "playwright",
+    "testing"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT"
+}

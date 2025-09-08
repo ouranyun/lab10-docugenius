@@ -1,0 +1,25 @@
+{
+  "name": "electronic-signature-automation",
+  "version": "1.0.0",
+  "description": "电子签章自动化测试系统 - 部署包",
+  "main": "scripts/cli.js",
+  "scripts": {
+    "start": "node scripts/cli.js",
+    "test": "node scripts/cli.js test",
+    "deploy": "node deploy.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "mcp": "^0.6.0",
+    "fs-extra": "^11.1.1",
+    "archiver": "^5.3.1"
+  },
+  "keywords": [
+    "electronic-signature",
+    "automation",
+    "testing",
+    "playwright"
+  ],
+  "author": "电子签章自动化团队",
+  "license": "MIT"
+}

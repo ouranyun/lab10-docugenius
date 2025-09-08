@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "generatedAt": "2025-09-04T05:48:47.741Z",
+    "totalStamps": 4
+  },
+  "stamps": [
+    {
+      "name": "陈涛",
+      "department": "信息安全部",
+      "x": 80,
+      "y": 823,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "刘鹏",
+      "department": "信息安全部",
+      "x": 240,
+      "y": 823,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "代剑兵",
+      "department": "网络管理中心",
+      "x": 400,
+      "y": 823,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    },
+    {
+      "name": "张良斌",
+      "department": "网络管理中心",
+      "x": 80,
+      "y": 923,
+      "width": 120,
+      "height": 60,
+      "page": 1
+    }
+  ]
+}

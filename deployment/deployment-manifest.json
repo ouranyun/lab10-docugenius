@@ -1,0 +1,129 @@
+{
+  "package": "electronic-signature-automation",
+  "version": "1.0.0",
+  "created": "2025-09-04T06:51:26.227Z",
+  "files": [
+    {
+      "path": "config\\integration_test_positions.json",
+      "size": 1835,
+      "modified": "2025-09-04T05:23:51.053Z"
+    },
+    {
+      "path": "config\\stamp_positions.json",
+      "size": 1892,
+      "modified": "2025-09-04T04:02:07.517Z"
+    },
+    {
+      "path": "config\\temp_stamp_config.json",
+      "size": 775,
+      "modified": "2025-09-04T05:48:47.742Z"
+    },
+    {
+      "path": "docs\\ACCEPTANCE_电子签章自动化测试.md",
+      "size": 22949,
+      "modified": "2025-09-04T06:46:53.225Z"
+    },
+    {
+      "path": "docs\\PROJECT_SUMMARY.md",
+      "size": 10507,
+      "modified": "2025-09-04T06:39:48.433Z"
+    },
+    {
+      "path": "docs\\USER_MANUAL.md",
+      "size": 7407,
+      "modified": "2025-09-04T06:38:36.931Z"
+    },
+    {
+      "path": "package.json",
+      "size": 579,
+      "modified": "2025-09-04T06:51:22.785Z"
+    },
+    {
+      "path": "README.md",
+      "size": 1853,
+      "modified": "2025-09-04T06:51:26.222Z"
+    },
+    {
+      "path": "scripts\\cli.js",
+      "size": 11996,
+      "modified": "2025-09-04T05:55:07.206Z"
+    },
+    {
+      "path": "scripts\\document_parser.js",
+      "size": 7390,
+      "modified": "2025-09-04T03:59:51.550Z"
+    },
+    {
+      "path": "scripts\\electronic_signature.js",
+      "size": 4567,
+      "modified": "2025-09-04T02:56:05.230Z"
+    },
+    {
+      "path": "scripts\\electronic_signature_mcp.js",
+      "size": 9389,
+      "modified": "2025-09-04T03:29:35.877Z"
+    },
+    {
+      "path": "scripts\\file_manager.js",
+      "size": 5609,
+      "modified": "2025-09-04T05:53:27.958Z"
+    },
+    {
+      "path": "scripts\\integration_test.js",
+      "size": 12624,
+      "modified": "2025-09-04T05:23:40.950Z"
+    },
+    {
+      "path": "scripts\\module_test.js",
+      "size": 8067,
+      "modified": "2025-09-04T05:55:51.026Z"
+    },
+    {
+      "path": "scripts\\performance_test.js",
+      "size": 8048,
+      "modified": "2025-09-04T06:29:11.961Z"
+    },
+    {
+      "path": "scripts\\signature_manager.js",
+      "size": 10325,
+      "modified": "2025-09-04T05:54:46.454Z"
+    },
+    {
+      "path": "scripts\\stamp_automation.js",
+      "size": 7139,
+      "modified": "2025-09-04T04:03:49.886Z"
+    },
+    {
+      "path": "scripts\\stamp_positioner.js",
+      "size": 7598,
+      "modified": "2025-09-04T04:01:46.905Z"
+    },
+    {
+      "path": "scripts\\user_manager.js",
+      "size": 5931,
+      "modified": "2025-09-04T05:54:09.992Z"
+    },
+    {
+      "path": "test_files\\test_document.docx",
+      "size": 28106,
+      "modified": "2025-09-02T08:22:37.395Z"
+    },
+    {
+      "path": "test_files\\test_document.pdf",
+      "size": 573,
+      "modified": "2025-09-04T03:29:22.967Z"
+    },
+    {
+      "path": "test_files\\test_document.txt",
+      "size": 140,
+      "modified": "2025-09-04T05:39:07.016Z"
+    }
+  ],
+  "dependencies": [
+    "playwright",
+    "mcp",
+    "fs-extra",
+    "archiver"
+  ],
+  "totalSize": 175299
+}

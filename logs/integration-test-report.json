@@ -1,0 +1,39 @@
+{
+  "timestamp": "2025-09-04T05:23:51.074Z",
+  "totalTests": 6,
+  "passedTests": 6,
+  "failedTests": 0,
+  "testResults": [
+    {
+      "test": "文档解析器",
+      "status": "PASS",
+      "details": "解析 10 名参会人员"
+    },
+    {
+      "test": "签章位置识别器",
+      "status": "PASS",
+      "details": "计算 2 个位置"
+    },
+    {
+      "test": "自动化脚本",
+      "status": "PASS",
+      "details": "接口验证成功"
+    },
+    {
+      "test": "端到端流程",
+      "status": "PASS",
+      "details": "解析 10 人 → 计算 10 位置 → 配置加载成功"
+    },
+    {
+      "test": "边界条件",
+      "status": "PASS",
+      "details": "空数组和单人场景验证成功"
+    },
+    {
+      "test": "异常情况",
+      "status": "PASS",
+      "details": "文件不存在错误处理正常"
+    }
+  ],
+  "summary": "ALL_TESTS_PASSED"
+}
